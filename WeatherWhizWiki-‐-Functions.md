@@ -37,7 +37,7 @@
 *         state:          Name of state, if applicable (in English)
     
 ###     qualityIndex : [1, 2, 3, 4, 5] 1 = Good, 2 = Fair, 3 = Moderate, 4 = Poor, 5 = Very Poor
-###     föroreningsdata  
+###     föroreningsdata - Array med prognos-objekt som innehåller följande
 *         "co":       concentration of CO (Carbon monoxide), μg/m3
 *         "no":       concentration of NO (Nitrogen monoxide), μg/m3
 *         "no2":      concentration of NO2 (Nitrogen dioxide), μg/m3
