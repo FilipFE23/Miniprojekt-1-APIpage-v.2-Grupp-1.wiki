@@ -1,21 +1,25 @@
 # api.js
 
+Modul med funktioner för att hämta ut väderdata från OpenWeather API:
+https://openweathermap.org/
+
 ## function getWeatherForecastByCity(cityName, maxResults = 5)
 
-Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos för väder för alla städer som motsvarar det namnet. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
+Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos för väder för alla städer som matchar det namnet från API. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
 
 ### Returvärde
 Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt dess väderprognoser.
 
-### Callback
-**Funktionsparameter** - array med objekt med föjande egenskaper:
+### Promise Callback
+**Funktionsparameter** - array med Stad-objekt med föjande egenskaper:
 * **location** -                         objekt med info om platsen vädenprognosen gäller: 
     * **location.cityName** -               namn på staden
+    * **location.cityId** -                 OpenWeathers ID-nummer för denna stad
     * **location.countryName** -            namn på landet staden ligger i
     * **location.sunrise** -                tid då solen går upp på platsen
     * **location.sunset** -                 tid då solen går ner på platsen
 
-* **forecasts** -                             objekt där varje prognos-datum är en egenskap som innehåller en array av forecast-objekt med prognoser var 3 timme för den dagen
+* **forecasts** -                             objekt där varje prognos-datum är en egenskap (YYYY-MM-DD) som innehåller en array av forecast-objekt med följande egenskaper:
     * **forecasts.dateTime** -                datum och tid för denna prognos som text
     * **forecasts.date** -                    datum för denna prognos som text (t.ex. 2024-01-10)
     * **forecasts.longDate** -                datum i längre format (t.ex. Wednesday, January 10)
@@ -34,10 +38,63 @@ Funktionen returnerar ett Promise; dess callback-funktion får en array med obje
     * **forecasts.rainOrSnowChance** -        chans för nederbörd i procent [0-100]
     * **forecasts.snowAmount** -              snömängd i mm
     * **forecasts.rainAmount** -              regnmängd i mm
-    * **forecasts.weatherType** -             Objekt med följande egenskaper: 
+    * **forecasts.weatherType** -             objekt med följande egenskaper: 
         * **forecasts.weatherType.main** -        vädertyp (t.ex "Clouds"), 
         * **forecasts.weatherType.description** - kort beskrivning (t.ex "overcast clouds"), 
         * **forecasts.weatherType.icon** -        ID för väder-ikon från API utan filändelse och sökväg (t.ex "02n")
+
+### Exempel
+Logga temperaturen vid första prognostillfället för 10 januari i första staden vars namn matchar "Stockholm":
+
+`getWeatherForecastByCity("Stockholm",1).then((weatherSearchResult) => {`
+    `console.log(weatherSearchResult[0].forecasts["2024-01-10"][0].temperature);`
+`});`
+
+
+***
+## function getCurrentWeatherByCity(cityName, maxResults = 5)
+
+Funktion som tar namnet på en stad som parameter och hämtar nuvarande väder för alla städer som matchar det namnet. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
+
+### Returvärde
+Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt dess nuvarande väder.
+
+### Promise Callback
+**Funktionsparameter** - array med Stad-objekt med föjande egenskaper:
+* **location** -                         objekt med info om platsen vädenprognosen gäller: 
+    * **location.cityName** -               namn på staden
+    * **location.cityId** -                 OpenWeathers ID-nummer för denna stad
+    * **location.countryName** -            namn på landet staden ligger i
+    * **location.sunrise** -                tid då solen går upp på platsen
+    * **location.sunset** -                 tid då solen går ner på platsen
+
+* **weather** -                             objekt med väderinformation med följande egenskaper:
+    * **weather.date** -                    datum för denna väderrapport som text (t.ex. 2024-01-10)
+    * **weather.longDate** -                datum i längre format (t.ex. Wednesday, January 10)
+    * **weather.time** -                    klockslag för denna väderrapport som text (t.ex. 13:30:15)
+    * **weather.timeHour** -                enbart timmen för väderrapport (t.ex. 13)
+    * **weather.cloudinessPercent** -       molnighet i procent [0-100]
+    * **weather.temperature** -             temperatur i celsius
+    * **weather.temperatureFeelsLike** -    upplevd temperatur pga blåst i celsius
+    * **weather.humidityPercent** -         luftfuktighet i procent [0-100]
+    * **weather.pressure** -                atmosfäriskt lufttryck (hPa)
+    * **weather.visibilityMeters** -        sikt i meter [0-10000]
+    * **weather.windSpeed** -               vindhastighet i meter per sekund
+    * **weather.windSpeedGust** -           vindhastighet i vindbyar i meter per sekund
+    * **weather.windDirectionDegrees** -    vindriktning i grader (Nord = 0, Öst = 90, Syd = 180, Väst 270)
+    * **weather.snowAmount** -              snömängd i mm
+    * **weather.rainAmount** -              regnmängd i mm
+    * **weather.weatherType** -             objekt med följande egenskaper: 
+        * **weather.weatherType.main** -        vädertyp (t.ex "Clouds"), 
+        * **weather.weatherType.description** - kort beskrivning (t.ex "overcast clouds"), 
+        * **weather.weatherType.icon** -        ID för väder-ikon från API utan filändelse och sökväg (t.ex "02n")
+
+### Exempel
+Logga temperaturen vid senaste mätning i första staden vars namn matchar "Stockholm":
+
+`getCurrentWeatherByCity("Stockholm",1).then((weatherSearchResult) => {`
+    `console.log(weatherSearchResult[0].weather.temperature);`
+`});`
 
 
 
