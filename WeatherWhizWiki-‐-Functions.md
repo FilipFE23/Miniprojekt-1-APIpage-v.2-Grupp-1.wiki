@@ -3,7 +3,7 @@
 Modul med funktioner för att hämta ut data om väder och luftföroreningar från OpenWeather API:
 https://openweathermap.org/
 
-## function getWeatherForecastByCity(cityName, maxResults = 5)
+## <a id="api-getWeatherForecastByCity">function getWeatherForecastByCity(cityName, maxResults = 5)
 
 Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos (var 3e timme) för väder för alla städer som matchar det namnet från API. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
 
@@ -51,7 +51,7 @@ Logga temperaturen vid första prognostillfället för 10 januari i första stad
 
 
 ***
-## function getCurrentWeatherByCity(cityName, maxResults = 5)
+## <a id="api-getCurrentWeatherByCity">function getCurrentWeatherByCity(cityName, maxResults = 5)
 
 Funktion som tar namnet på en stad som parameter och hämtar nuvarande väder för alla städer som matchar det namnet. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
 
@@ -96,7 +96,7 @@ Logga temperaturen vid senaste mätning i första staden vars namn matchar "Stoc
 
 
 ***
-## getPollutionForecastByCity(cityName, maxResults = 5)
+## <a id="api-getPollutionForecastByCity">function getPollutionForecastByCity(cityName, maxResults = 5)
 
 Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos för luftföroreningar för alla städer som matchar det namnet från API. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
 
@@ -133,7 +133,7 @@ Logga kvalitets-index vid första prognostillfället i första staden vars namn 
 
 
 ***
-## function getCurrentPollutionByCity(cityName, maxResults = 5)
+## <a id="api-getCurrentPollutionByCity">function getCurrentPollutionByCity(cityName, maxResults = 5)
 
 Funktion som tar namnet på en stad som parameter och hämtar data om nuvarande luftföroreningar för alla städer som matchar det namnet. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
 
@@ -164,6 +164,27 @@ Logga nuvarande kvalitets-index i första staden vars namn matchar "Stockholm":
 `getCurrentWeatherByCity("Stockholm",1).then((weatherSearchResult) => {`
     `console.log(weatherSearchResult[0].qualityIndex);`
 `});`
+
+
+***
+# interface.js
+
+Modul med funktioner för att presentera data om väder och luftföroreningar på webbsidan.
+
+
+## function buildWeatherForecastsCallback(weatherSearchResult)
+
+Callback-funktion för användning med [getWeatherForecastByCity()](#api-getWeatherForecastByCity), bygger HTML-presentation på webbsidan av mottagen data för väderprognoser.
+
+## function buildCurrentWeatherCallback(weatherSearchResult)
+
+## function buildCurrentPollutionCallback(pollutionData)
+
+## function buildPollutionForecastCallback(pollutionCities)
+
+## function showErrorMessage(errorText)
+
+## function clearErrorMessages()
 
 
 ***
