@@ -11,6 +11,7 @@ Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos 
 Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt dess väderprognoser.
 
 ### Promise Callback
+Se [buildWeatherForecastsCallback()](#interface-buildWeatherForecastsCallback) för exempel på callback-funktion.
 **Funktionsparameter** - array med Stad-objekt med följande egenskaper:
 * **location** -                         objekt med info om platsen vädenprognosen gäller: 
     * **location.cityName** -               namn på staden
@@ -59,6 +60,7 @@ Funktion som tar namnet på en stad som parameter och hämtar nuvarande väder f
 Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt dess nuvarande väder.
 
 ### Promise Callback
+Se [buildCurrentWeatherCallback()](#interface-buildCurrentWeatherCallback) för exempel på callback-funktion.
 **Funktionsparameter** - array med Stad-objekt med följande egenskaper:
 * **location** -                         objekt med info om platsen vädenprognosen gäller: 
     * **location.cityName** -               namn på staden
@@ -104,6 +106,7 @@ Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos 
 Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt prognoser om luftföroreningar varje timme i 5 dagar framåt.
 
 ### Promise Callback
+Se [buildPollutionForecastCallback()](#interface-buildPollutionForecastCallback) för exempel på callback-funktion.
 **Funktionsparameter** - array med Stad-objekt med följande egenskaper:
 * **location** -                         objekt med info om platsen vädenprognosen gäller med följande egenskaper: 
     * **location.cityName** -               namn på staden
@@ -142,6 +145,7 @@ Funktionen returnerar ett Promise; dess callback-funktion får en array med obje
 
 ### Promise Callback
 **Funktionsparameter** - array med Stad-objekt med följande egenskaper:
+Se [buildCurrentPollutionCallback()](#interface-buildCurrentPollutionCallback) för exempel på en callback-funktion.
 * **location** -                         objekt med info om platsen vädenprognosen gäller med följande egenskaper: 
     * **location.cityName** -               namn på staden
     * **location.country** -                 landskod på landet staden ligger i
@@ -172,7 +176,7 @@ Logga nuvarande kvalitets-index i första staden vars namn matchar "Stockholm":
 Modul med funktioner för att presentera data om väder och luftföroreningar på webbsidan.
 
 
-## function buildWeatherForecastsCallback(weatherSearchResult)
+## <a id="interface-buildWeatherForecastsCallback">function buildWeatherForecastsCallback(weatherSearchResult)
 
 Callback-funktion för användning med [getWeatherForecastByCity()](#api-getWeatherForecastByCity), bygger HTML-presentation på webbsidan av mottagen data för väderprognoser för städer. Se [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för beskrivning av vad weatherSearchResult-parametern innehåller. 
 
@@ -181,7 +185,7 @@ Presentera femdygnsprognos för städer vars namn matchar "Malmö" på webbsidan
 
 `getWeatherForecastByCity("Malmö").then(buildWeatherForecastsCallback);`
 
-## function buildCurrentWeatherCallback(weatherSearchResult)
+## <a id="interface-buildCurrentWeatherCallback">function buildCurrentWeatherCallback(weatherSearchResult)
 
 Callback-funktion för användning med [getCurrentWeatherByCity()](#api-getCurrentWeatherByCity), bygger HTML-presentation på webbsidan av mottagen data för nuvarande väder i städer. Se [getCurrentWeatherByCity()](#api-getCurrentWeatherByCity) för beskrivning av vad weatherSearchResult-parametern innehåller. 
 
@@ -190,7 +194,7 @@ Presentera nuvarande väder i första staden vars namn matchar "Malmö" på webb
 
 `getCurrentWeatherByCity("Malmö", 1).then(buildCurrentWeatherCallback);`
 
-## function buildCurrentPollutionCallback(pollutionData)
+## <a id="interface-buildCurrentPollutionCallback">function buildCurrentPollutionCallback(pollutionData)
 
 Callback-funktion för användning med [getCurrentPollutionByCity()](#api-getCurrentPollutionByCity), bygger HTML-presentation på webbsidan av mottagen data om aktuella luftföroreningar för städer. Se [getCurrentPollutionByCity()](#api-getCurrentPollutionByCity) för beskrivning av vad pollutionData-parametern innehåller. 
 
@@ -199,7 +203,7 @@ Presentera information om aktuella luftföroreningar i första staden vars namn 
 
 `getCurrentPollutionByCity("Malmö", 1).then(buildCurrentPollutionCallback);`
 
-## function buildPollutionForecastCallback(pollutionCities)
+## <a id="interface-buildPollutionForecastCallback">function buildPollutionForecastCallback(pollutionCities)
 
 Callback-funktion för användning med [getPollutionForecastByCity()](#api-getPollutionForecastByCity), bygger HTML-presentation på webbsidan av mottagen data om 5-dygnsprognoser för luftföroreningar i städer. Se [getPollutionForecastByCity()](#api-getPollutionForecastByCity) för beskrivning av vad pollutionCities-parametern innehåller. 
 
@@ -208,23 +212,23 @@ Presentera information om förutspådda luftföroreningar för nästkommande 5 d
 
 `getPollutionForecastByCity("Malmö").then(buildPollutionForecastCallback);`
 
-## function showErrorMessage(errorText)
+## <a id="interface-showErrorMessage">function showErrorMessage(errorText)
 
 Visa felmeddelande för användaren på webbsidan. Parametern errorText är felmeddelandet som skall visas. 
 
-## function clearErrorMessages()
+## <a id="interface-clearErrorMessages">function clearErrorMessages()
 
 Ta bort eventuella felmeddelanden som visas för användaren på webbsidan.
 
 ***
+ 
+ 
+ 
+ 
 
+ 
 
-
-
-
-
-
-
+ 
 
 ### Parameter weatherSearchResult som skickas till callbackfunktionen är en Array med objekt för varje plats/stad med följande properties:
 
