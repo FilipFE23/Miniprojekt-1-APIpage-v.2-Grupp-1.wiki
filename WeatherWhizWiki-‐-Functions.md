@@ -127,7 +127,21 @@ Funktionen returnerar ett Promise; dess callback-funktion får en array med obje
         * **pollution.pollutants.pm10** -      koncentration av grova partiklar i μg/m3
         * **pollution.pollutants.nh3** -       koncentration av ammoniak i μg/m3
 
+### Exempel
+Logga kvalitets-index vid första prognostillfället i första staden vars namn matchar "Stockholm":
+
+`getCurrentWeatherByCity("Stockholm",1).then((pollutionSearchResult) => {`
+    `console.log(pollutionSearchResult[0].pollution[0].qualityIndex);`
+`});`
+
 ***
+
+
+
+
+
+
+
 
 
 ### Parameter weatherSearchResult som skickas till callbackfunktionen är en Array med objekt för varje plats/stad med följande properties:
