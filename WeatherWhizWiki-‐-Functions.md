@@ -50,7 +50,7 @@ Logga temperaturen vid första prognostillfället för 10 januari i första stad
 `});`
 
 
-***
+
 ## <a id="api-getCurrentWeatherByCity">function getCurrentWeatherByCity(cityName, maxResults = 5)
 
 Funktion som tar namnet på en stad som parameter och hämtar nuvarande väder för alla städer som matchar det namnet. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
@@ -95,7 +95,7 @@ Logga temperaturen vid senaste mätning i första staden vars namn matchar "Stoc
 `});`
 
 
-***
+
 ## <a id="api-getPollutionForecastByCity">function getPollutionForecastByCity(cityName, maxResults = 5)
 
 Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos för luftföroreningar för alla städer som matchar det namnet från API. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
@@ -132,7 +132,7 @@ Logga kvalitets-index vid första prognostillfället i första staden vars namn 
 `});`
 
 
-***
+
 ## <a id="api-getCurrentPollutionByCity">function getCurrentPollutionByCity(cityName, maxResults = 5)
 
 Funktion som tar namnet på en stad som parameter och hämtar data om nuvarande luftföroreningar för alla städer som matchar det namnet. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
@@ -177,7 +177,7 @@ Modul med funktioner för att presentera data om väder och luftföroreningar p�
 Callback-funktion för användning med [getWeatherForecastByCity()](#api-getWeatherForecastByCity), bygger HTML-presentation på webbsidan av mottagen data för väderprognoser för städer. Se [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för beskrivning av vad weatherSearchResult-parametern innehåller. 
 
 ### Exempel
-Presentera femdygnsprognos för alla städer vars namn matchar "Malmö" på webbsidan.
+Presentera femdygnsprognos för städer vars namn matchar "Malmö" på webbsidan.
 
 `getWeatherForecastByCity("Malmö").then(buildWeatherForecastsCallback);`
 
@@ -186,11 +186,18 @@ Presentera femdygnsprognos för alla städer vars namn matchar "Malmö" på webb
 Callback-funktion för användning med [getCurrentWeatherByCity()](#api-getCurrentWeatherByCity), bygger HTML-presentation på webbsidan av mottagen data för nuvarande väder i städer. Se [getCurrentWeatherByCity()](#api-getCurrentWeatherByCity) för beskrivning av vad weatherSearchResult-parametern innehåller. 
 
 ### Exempel
-Presentera nuvarande väder i alla städer vars namn matchar "Malmö" på webbsidan.
+Presentera nuvarande väder i första staden vars namn matchar "Malmö" på webbsidan.
 
-`getCurrentWeatherByCity("Malmö").then(buildCurrentWeatherCallback);`
+`getCurrentWeatherByCity("Malmö", 1).then(buildCurrentWeatherCallback);`
 
 ## function buildCurrentPollutionCallback(pollutionData)
+
+Callback-funktion för användning med [getCurrentPollutionByCity()](#api-getCurrentPollutionByCity), bygger HTML-presentation på webbsidan av mottagen data om aktuella luftföroreningar för städer. Se [getCurrentPollutionByCity()](#api-getCurrentPollutionByCity) för beskrivning av vad pollutionData-parametern innehåller. 
+
+### Exempel
+Presentera information om aktuella luftföroreningar i första staden vars namn matchar "Malmö" på webbsidan.
+
+`getCurrentPollutionByCity("Malmö", 1).then(buildCurrentPollutionCallback);`
 
 ## function buildPollutionForecastCallback(pollutionCities)
 
