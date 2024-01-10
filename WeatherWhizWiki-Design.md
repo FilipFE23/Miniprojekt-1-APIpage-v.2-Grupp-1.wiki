@@ -7,9 +7,13 @@ Apputvecklingen började här och tog sig senare mer konkreta uttryck i form av 
 
 ### Typsnitt:
 Källa: https://fonts.google.com/specimen/Inter?query=inter
+
 Genomgående typsnitt: Inter
+
 Storlek: Bold and Normal
+
 #e2a266
+
 #3b3b76
 
 ### Sociala medier ikoner:
