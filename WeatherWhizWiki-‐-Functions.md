@@ -9,22 +9,22 @@ Funktionen returnerar ett Promise; dess callback-funktion får en array med obje
 
 ### Callback
 **Funktionsparameter** - array med objekt med föjande egenskaper:
-* **location**                         Objekt med info om platsen vädenprognosen gäller: 
-    * **location.cityName** -               Namn på staden
-    * **location.countryName** -            Namn på landet staden ligger i
-    * **location.sunrise** -                Tid då solen går upp på platsen
-    * **location.sunset** -                 Tid då solen går ner på platsen
+* **location** -                         objekt med info om platsen vädenprognosen gäller: 
+    * **location.cityName** -               namn på staden
+    * **location.countryName** -            namn på landet staden ligger i
+    * **location.sunrise** -                tid då solen går upp på platsen
+    * **location.sunset** -                 tid då solen går ner på platsen
 
-* **forecasts** -                           objekt med datum som property som innehåller en array av forecast-objekt med prognoser för den dagen
+* **forecasts** -                             objekt där varje prognos-datum är en egenskap som innehåller en array av forecast-objekt med prognoser var 3 timme för den dagen
     * **forecasts.dateTime** -                datum och tid för denna prognos som text
-    * **forecasts.date** -                    datum för denna prognos som text
-    * **forecasts.longDate** -                datum i längre format typ "Onsdag 10 januari"
-    * **forecasts.time** -                    klockslag för denna prognos som text
-    * **forecasts.timeHour** -                enbart timmen i klockslaget
-    * **forecasts.timeOfDay** -               Tid på dygnet (Day/Night)
+    * **forecasts.date** -                    datum för denna prognos som text (t.ex. 2024-01-10)
+    * **forecasts.longDate** -                datum i längre format (t.ex. Wednesday, January 10)
+    * **forecasts.time** -                    klockslag för denna prognos som text (t.ex. 13:30:15)
+    * **forecasts.timeHour** -                enbart timmen i klockslaget (t.ex. 13)
+    * **forecasts.timeOfDay** -               tid på dygnet [Day/Night]
     * **forecasts.cloudinessPercent** -       molnighet i procent [0-100]
     * **forecasts.temperature** -             temperatur i celsius
-    * **forecasts.temperatureFeelsLike** -     upplevd temperatur pga blåst i celsius
+    * **forecasts.temperatureFeelsLike** -    upplevd temperatur pga blåst i celsius
     * **forecasts.humidityPercent** -         luftfuktighet i procent [0-100]
     * **forecasts.pressure** -                atmosfäriskt lufttryck (hPa)
     * **forecasts.visibilityMeters** -        sikt i meter [0-10000]
