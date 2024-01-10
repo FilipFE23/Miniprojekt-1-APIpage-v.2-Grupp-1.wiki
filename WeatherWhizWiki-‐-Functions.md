@@ -1,6 +1,6 @@
 # api.js
 
-Modul med funktioner för att hämta ut väderdata från OpenWeather API:
+Modul med funktioner för att hämta ut data om väder och luftföroreningar från OpenWeather API:
 https://openweathermap.org/
 
 ## function getWeatherForecastByCity(cityName, maxResults = 5)
@@ -97,8 +97,35 @@ Logga temperaturen vid senaste mätning i första staden vars namn matchar "Stoc
 `});`
 
 
+***
+## getPollutionForecastByCity(cityName, maxResults = 5)
 
+Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos för luftföroreningar för alla städer som matchar det namnet från API. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
 
+### Returvärde
+Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt dess prognos om dess luftföroreningar.
+
+### Promise Callback
+**Funktionsparameter** - array med Stad-objekt med föjande egenskaper:
+* **location** -                         objekt med info om platsen vädenprognosen gäller med följande egenskaper: 
+    * **location.cityName** -               namn på staden
+    * **location.country** -                 landskod på landet staden ligger i
+    * **location.countryName** -            namn på landet staden ligger i
+    * **location.state** -                namnet på den delstat staden ligger i, om relevant.
+
+* **pollution** -                             array med prognos-objekt som innehåller följande egenskaper:
+    * **pollution.date** -                    datum för denna prognos som text (t.ex. 2024-01-10)
+    * **pollution.time** -                    tid för denna prognos som text (t.ex. 13:30:15)
+    * **pollution.qualityIndex** -            samlat omdöme, [1, 2, 3, 4, 5] 1 = Good, 2 = Fair, 3 = Moderate, 4 = Poor, 5 = Very Poor
+    * **pollution.pollutants** -              objekt med följande egenskaper:
+        * **pollution.pollutants.co** -        koncentration av kolmonoxid i μg/m3
+        * **pollution.pollutants.no** -        koncentration av kvävemonoxid i μg/m3
+        * **pollution.pollutants.no2** -       koncentration av kvävedioxid i μg/m3
+        * **pollution.pollutants.o3** -        koncentration av ozon i μg/m3
+        * **pollution.pollutants.so2** -       koncentration av svaveldioxid i μg/m3
+        * **pollution.pollutants.pm2_5** -     koncentration av fina partiklar i μg/m3
+        * **pollution.pollutants.pm10** -      koncentration av grova partiklar i μg/m3
+        * **pollution.pollutants.nh3** -       koncentration av ammoniak i μg/m3
 
 ***
 
