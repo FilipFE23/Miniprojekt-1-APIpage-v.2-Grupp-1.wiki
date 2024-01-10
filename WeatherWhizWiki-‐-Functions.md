@@ -8,35 +8,35 @@ Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos 
 Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt dess väderprognoser.
 
 ### Callback-parameter - array med objekt med föjande egenskaper:
-* location                         Objekt med info om platsen vädenprognosen gäller: 
-    * location.cityName               Namn på staden
-    * location.countryName            Namn på landet staden ligger i
-    * location.sunrise                Tid då solen går upp på platsen
-    * location.sunset                 Tid då solen går ner på platsen
+* **location**                         Objekt med info om platsen vädenprognosen gäller: 
+    * **location.cityName**               Namn på staden
+    * **location.countryName**            Namn på landet staden ligger i
+    * **location.sunrise**                Tid då solen går upp på platsen
+    * **location.sunset**                 Tid då solen går ner på platsen
 
-* forecasts                           objekt med datum som property som innehåller en array av forecast-objekt med prognoser för den dagen
-    * forecasts.dateTime                datum och tid för denna prognos som text
-    * forecasts.date                    datum för denna prognos som text
-    * forecasts.longDate                datum i längre format typ "Onsdag 10 januari"
-    * forecasts.time                    klockslag för denna prognos som text
-    * forecasts.timeHour                enbart timmen i klockslaget
-    * forecasts.timeOfDay               Tid på dygnet (Day/Night)
-    * forecasts.cloudinessPercent       molnighet i procent [0-100]
-    * forecasts.temperature             temperatur i celsius
-    * forecasts.temperatureFeelsLike     upplevd temperatur pga blåst i celsius
-    * forecasts.humidityPercent         luftfuktighet i procent [0-100]
-    * forecasts.pressure                atmosfäriskt lufttryck (hPa)
-    * forecasts.visibilityMeters        sikt i meter [0-10000]
-    * forecasts.windSpeed               vindhastighet i meter per sekund
-    * forecasts.windSpeedGust           vindhastighet i vindbyar i meter per sekund
-    * forecasts.windDirectionDegrees    vindriktning i grader (Nord = 0, Öst = 90, Syd = 180, Väst 270)
-    * forecasts.rainOrSnowChance        chans för nederbörd i procent [0-100]
-    * forecasts.snowAmount              snömängd i mm
-    * forecasts.rainAmount              regnmängd i mm
-    * forecasts.weatherType             Objekt med följande egenskaper: 
-        * forecasts.weatherType.main        vädertyp (t.ex "Clouds"), 
-        * forecasts.weatherType.description kort beskrivning (t.ex "overcast clouds"), 
-        * forecasts.weatherType.icon        ID för väder-ikon från API utan filändelse och sökväg (t.ex "02n")
+* **forecasts**                           objekt med datum som property som innehåller en array av forecast-objekt med prognoser för den dagen
+    * **forecasts.dateTime**                datum och tid för denna prognos som text
+    * **forecasts.date**                    datum för denna prognos som text
+    * **forecasts.longDate**                datum i längre format typ "Onsdag 10 januari"
+    * **forecasts.time**                    klockslag för denna prognos som text
+    * **forecasts.timeHour**                enbart timmen i klockslaget
+    * **forecasts.timeOfDay**               Tid på dygnet (Day/Night)
+    * **forecasts.cloudinessPercent**       molnighet i procent [0-100]
+    * **forecasts.temperature**             temperatur i celsius
+    * **forecasts.temperatureFeelsLike**     upplevd temperatur pga blåst i celsius
+    * **forecasts.humidityPercent**         luftfuktighet i procent [0-100]
+    * **forecasts.pressure**                atmosfäriskt lufttryck (hPa)
+    * **forecasts.visibilityMeters**        sikt i meter [0-10000]
+    * **forecasts.windSpeed**               vindhastighet i meter per sekund
+    * **forecasts.windSpeedGust**           vindhastighet i vindbyar i meter per sekund
+    * **forecasts.windDirectionDegrees**    vindriktning i grader (Nord = 0, Öst = 90, Syd = 180, Väst 270)
+    * **forecasts.rainOrSnowChance**        chans för nederbörd i procent [0-100]
+    * **forecasts.snowAmount**              snömängd i mm
+    * **forecasts.rainAmount**              regnmängd i mm
+    * **forecasts.weatherType**             Objekt med följande egenskaper: 
+        * **forecasts.weatherType.main**        vädertyp (t.ex "Clouds"), 
+        * **forecasts.weatherType.description** kort beskrivning (t.ex "overcast clouds"), 
+        * **forecasts.weatherType.icon**        ID för väder-ikon från API utan filändelse och sökväg (t.ex "02n")
 
 
 
