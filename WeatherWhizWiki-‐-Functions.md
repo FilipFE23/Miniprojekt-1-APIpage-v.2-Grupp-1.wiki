@@ -201,10 +201,20 @@ Presentera information om aktuella luftföroreningar i första staden vars namn 
 
 ## function buildPollutionForecastCallback(pollutionCities)
 
+Callback-funktion för användning med [getPollutionForecastByCity()](#api-getPollutionForecastByCity), bygger HTML-presentation på webbsidan av mottagen data om 5-dygnsprognoser för luftföroreningar i städer. Se [getPollutionForecastByCity()](#api-getPollutionForecastByCity) för beskrivning av vad pollutionCities-parametern innehåller. 
+
+### Exempel
+Presentera information om förutspådda luftföroreningar för nästkommande 5 dagar i städer vars namn matchar "Malmö" på webbsidan.
+
+`getPollutionForecastByCity("Malmö").then(buildPollutionForecastCallback);`
+
 ## function showErrorMessage(errorText)
+
+Visa felmeddelande för användaren på webbsidan. Parametern errorText är felmeddelandet som skall visas. 
 
 ## function clearErrorMessages()
 
+Ta bort eventuella felmeddelanden som visas för användaren på webbsidan.
 
 ***
 
