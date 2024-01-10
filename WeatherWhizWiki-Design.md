@@ -26,3 +26,6 @@ Källa: https://fontawesome.com/search?q=FACE&o=r&m=free
 
 Picture (About us)
 Källa: https://fastly.picsum.photos/id/93/2000/1334.jpg?hmac=HdhcVTbAYkFCXsu1qBRWeEPiy05Qjc3LbnMWJlfEFjo
+
+### Design draft:
+![Design draft #1](https://i.ibb.co/dMN0qLJ/Clipboard-01-10-2024-01.jpg)
