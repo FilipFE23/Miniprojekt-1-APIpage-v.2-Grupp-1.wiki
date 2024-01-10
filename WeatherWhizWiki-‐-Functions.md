@@ -174,9 +174,21 @@ Modul med funktioner för att presentera data om väder och luftföroreningar p�
 
 ## function buildWeatherForecastsCallback(weatherSearchResult)
 
-Callback-funktion för användning med [getWeatherForecastByCity()](#api-getWeatherForecastByCity), bygger HTML-presentation på webbsidan av mottagen data för väderprognoser.
+Callback-funktion för användning med [getWeatherForecastByCity()](#api-getWeatherForecastByCity), bygger HTML-presentation på webbsidan av mottagen data för väderprognoser för städer. Se [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för beskrivning av vad weatherSearchResult-parametern innehåller. 
+
+### Exempel
+Presentera femdygnsprognos för alla städer vars namn matchar "Malmö" på webbsidan.
+
+`getWeatherForecastByCity("Malmö").then(buildWeatherForecastsCallback);`
 
 ## function buildCurrentWeatherCallback(weatherSearchResult)
+
+Callback-funktion för användning med [getCurrentWeatherByCity()](#api-getCurrentWeatherByCity), bygger HTML-presentation på webbsidan av mottagen data för nuvarande väder i städer. Se [getCurrentWeatherByCity()](#api-getCurrentWeatherByCity) för beskrivning av vad weatherSearchResult-parametern innehåller. 
+
+### Exempel
+Presentera nuvarande väder i alla städer vars namn matchar "Malmö" på webbsidan.
+
+`getCurrentWeatherByCity("Malmö").then(buildCurrentWeatherCallback);`
 
 ## function buildCurrentPollutionCallback(pollutionData)
 
