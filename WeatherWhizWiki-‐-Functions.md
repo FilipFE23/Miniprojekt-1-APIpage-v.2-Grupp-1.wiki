@@ -12,6 +12,7 @@ Funktionen returnerar ett Promise; dess callback-funktion får en array med obje
 
 ### Promise Callback
 Se [buildWeatherForecastsCallback()](#interface-buildWeatherForecastsCallback) för exempel på callback-funktion.
+
 **Funktionsparameter** - array med Stad-objekt med följande egenskaper:
 * **location** -                         objekt med info om platsen vädenprognosen gäller: 
     * **location.cityName** -               namn på staden
@@ -61,6 +62,7 @@ Funktionen returnerar ett Promise; dess callback-funktion får en array med obje
 
 ### Promise Callback
 Se [buildCurrentWeatherCallback()](#interface-buildCurrentWeatherCallback) för exempel på callback-funktion.
+
 **Funktionsparameter** - array med Stad-objekt med följande egenskaper:
 * **location** -                         objekt med info om platsen vädenprognosen gäller: 
     * **location.cityName** -               namn på staden
@@ -107,6 +109,7 @@ Funktionen returnerar ett Promise; dess callback-funktion får en array med obje
 
 ### Promise Callback
 Se [buildPollutionForecastCallback()](#interface-buildPollutionForecastCallback) för exempel på callback-funktion.
+
 **Funktionsparameter** - array med Stad-objekt med följande egenskaper:
 * **location** -                         objekt med info om platsen vädenprognosen gäller med följande egenskaper: 
     * **location.cityName** -               namn på staden
@@ -146,6 +149,7 @@ Funktionen returnerar ett Promise; dess callback-funktion får en array med obje
 ### Promise Callback
 **Funktionsparameter** - array med Stad-objekt med följande egenskaper:
 Se [buildCurrentPollutionCallback()](#interface-buildCurrentPollutionCallback) för exempel på en callback-funktion.
+
 * **location** -                         objekt med info om platsen vädenprognosen gäller med följande egenskaper: 
     * **location.cityName** -               namn på staden
     * **location.country** -                 landskod på landet staden ligger i
