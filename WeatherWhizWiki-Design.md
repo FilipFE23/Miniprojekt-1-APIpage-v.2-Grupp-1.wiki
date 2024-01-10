@@ -1,3 +1,3 @@
 # Konceptskiss
 
-![Koncept #1](https://ibb.co/58k7NP3)
+![Koncept #1](https://i.ibb.co/k8JdRtT/IMG-20240110-112555.jpg)
