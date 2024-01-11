@@ -5,27 +5,28 @@ Apputvecklingen började här och tog sig senare mer konkreta uttryck i form av 
 
 # Grafiska riktlinjer
 
-### Typsnitt:
+**Typsnitt**
 Källa: https://fonts.google.com/specimen/Inter?query=inter
-
 Genomgående typsnitt: Inter
-
 Storlek: Bold and Normal
 
+**Palette (hex)**
 #e2a266
-
 #3b3b76
+#FFFFFF 
+#000000
 
-### Sociala medier ikoner:
-
+**Social media Icons**
 Källa: https://fontawesome.com/search?q=FACE&o=r&m=free
 
 <i class="fa-brands fa-instagram"></i>
 <i class="fa-brands fa-facebook"></i>
 <i class="fa-brands fa-x-twitter"></i>
 
-Picture (About us)
+**Picture (About us)**
 Källa: https://fastly.picsum.photos/id/93/2000/1334.jpg?hmac=HdhcVTbAYkFCXsu1qBRWeEPiy05Qjc3LbnMWJlfEFjo
 
+
+
 ### Design draft:
-![Design draft #1](https://i.ibb.co/dMN0qLJ/Clipboard-01-10-2024-01.jpg)
+https://www.figma.com/file/89nnSsfW4sQmAdMb0GbnzY/Weather-app?type=design&node-id=0%3A1&mode=design&t=vt77O9p8Fgztxily-1
