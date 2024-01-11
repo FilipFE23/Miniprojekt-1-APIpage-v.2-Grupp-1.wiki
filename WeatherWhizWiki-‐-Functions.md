@@ -232,3 +232,6 @@ Visa felmeddelande för användaren på webbsidan. Parametern errorText är felm
 
 Ta bort eventuella felmeddelanden som visas för användaren på webbsidan.
 
+## <a id="interface-toggleDarkMode">function toggleDarkMode(enableDarkMode)
+
+Aktivera/deaktivera darkmode på webbsidan beroende på parametern enableDarkMode [true, false].
