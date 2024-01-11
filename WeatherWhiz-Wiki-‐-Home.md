@@ -1,6 +1,6 @@
-**WeatherWhiz** är en app som ger dig möjligheten att söka fram meteorologisk data från geografiska träffpunkter genom sökning på stad eller kommun. Datan hämtas från openweathermap.org-API't. Du kan få fram temperatur, vind, nederbörd och förorenings uppgifter.
+**WeatherWhiz** är en app som ger dig möjligheten att söka fram meteorologisk data från geografiska träffpunkter genom sökning på stad eller kommun. Datan hämtas från openweathermap.org-API't. Du kan få fram temperatur, vind, nederbörd och föroreningsuppgifter.
 
-Datan visas i två olika vyer. Den första är den för tillfället gällande prognosen i realtid i relation till användarens sökning och den andra är en 5 dygns prognos.
+Datan visas i två olika vyer. Den första är den för tillfället gällande prognosen i realtid i relation till användarens sökning och den andra är en 5-dygnsprognos.
 
 Utvecklingsteamet består av;
 * Filip - Github administratör, Javascript och Html
