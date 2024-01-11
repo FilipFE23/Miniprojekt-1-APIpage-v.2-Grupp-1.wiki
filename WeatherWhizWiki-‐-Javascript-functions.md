@@ -249,6 +249,12 @@ Hanterar sökformulär för vädersökning.
 
 Anropar [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för att hämta ut nuvarande väder för den första staden som matchar användarens sökning från API, och skickar dem till [buildCurrentWeatherCallback()](#interface-buildCurrentWeatherCallback) för att presentera dem på sidan.
 
-Anropar [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för att hämta ut väderprognoser för städer som matchar användarens sökning från API, och skickar dem till [buildWeatherForecastsCallback()](#interface-buildWeatherForecastsCallback) för att presentera dem på sidan.
+Anropar även [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för att hämta ut väderprognoser för städer som matchar användarens sökning från API, och skickar dem till [buildWeatherForecastsCallback()](#interface-buildWeatherForecastsCallback) för att presentera dem på sidan.
 
+## Submit-handler: #pullutionform form
 
+Hanterar sökformulär för sökning på luftföroreningar.
+
+Anropar [getCurrentPollutionByCity()](#api-getCurrentPollutionByCity) för att hämta ut data om luftföroreningar från den första staden som matchar användarens sökning från API, och skickar dem till [buildCurrentPollutionCallback()](#interface-buildCurrentPollutionCallback) för att presentera resultatet på sidan. 
+
+Anropar också [getPollutionForecastByCity()](#api-getPollutionForecastByCity) för att hämta en 5-dygnsprognos över luftföroreningar i städer som matchar användarens sökning från API, och skickar dem till [buildPollutionForecastCallback()](#interface-buildPollutionForecastCallback) för att presentera dem på sidan.
