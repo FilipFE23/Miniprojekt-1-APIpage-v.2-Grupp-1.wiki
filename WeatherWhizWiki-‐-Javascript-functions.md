@@ -235,3 +235,20 @@ Ta bort eventuella felmeddelanden som visas för användaren på webbsidan.
 ## <a id="interface-toggleDarkMode">function toggleDarkMode(enableDarkMode)
 
 Aktivera/deaktivera darkmode på webbsidan beroende på parametern enableDarkMode [true, false].
+
+
+***
+
+# main.js
+
+Huvudscript för sidan som främst innehåller event-handlers för när användaren interagerar med sidan.
+
+## Submit-handler: #homeform form
+
+Hanterar sökformulär för vädersökning. 
+
+Anropar [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för att hämta ut nuvarande väder för den första staden som matchar användarens sökning från API, och skickar dem till [buildCurrentWeatherCallback()](#interface-buildCurrentWeatherCallback) för att presentera dem på sidan.
+
+Anropar [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för att hämta ut väderprognoser för städer som matchar användarens sökning från API, och skickar dem till [buildWeatherForecastsCallback()](#interface-buildWeatherForecastsCallback) för att presentera dem på sidan.
+
+
