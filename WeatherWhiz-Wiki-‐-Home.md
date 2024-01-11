@@ -2,7 +2,7 @@
 
 Datan visas i två olika vyer. Den första är den för tillfället gällande prognosen i realtid i relation till användarens sökning och den andra är en 5 dygns prognos.
 
-Utvecklings teamet består av;
+Utvecklingsteamet består av;
 * Filip - Github administratör, Javascript och Html
 * Johanna - Html markup, dokumentation
 * Kristoffer - Javascript administratör, Css
