@@ -237,6 +237,8 @@ Presentera femdygnsprognos för städer vars namn matchar "Malmö" på webbsidan
 
 ## <a id="interface-buildCurrentWeatherCallback">function buildCurrentWeatherCallback(weatherSearchResult)
 
+Filip fixade buildCurrentWeatherCallback funktionen.
+
 Callback-funktion för användning med [getCurrentWeatherByCity()](#api-getCurrentWeatherByCity), bygger HTML-presentation på webbsidan av mottagen data för nuvarande väder i städer. Se [getCurrentWeatherByCity()](#api-getCurrentWeatherByCity) för beskrivning av vad weatherSearchResult-parametern innehåller. 
 
 Varje stad presenteras som en ruta med namn och land överst, följt av nuvarande väder på stället. Hela rutan kan kollapsas och expanderas genom att klicka på stadsnamnet. 
