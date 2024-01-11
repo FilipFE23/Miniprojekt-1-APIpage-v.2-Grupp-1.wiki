@@ -1,4 +1,16 @@
-# api.js
+# Sammanfattning
+
+Vi använder Javascript för att hämta information från [OpenWeather API](https://openweathermap.org/) och konstruera HTML för att visa väder-rapporter och prognoser om luftföroreningar. Användaren anger namnet på en stad och presenteras med antingen nuvarande väder och femdygnsprognos, eller nuvarande situation med luftföroreningar och en femdygnsprognos.
+
+Javascript-koden är uppdelad i en huvudscript-fil (main.js) och tre stycken moduler enligt följande struktur:
+* **[api.js](#api-file)** - Innehåller funktioner för att hämta information från olika API endpoints och behandla datan som fås som svar. 
+* **[interface.js](#interface-file)** - Innehåller funktioner för att presentera information som mottagits från API-anropsfunktioner i [api.js](#api-file) i HTML-format på webbsidan. Innehåller även funktioner för att växla darkmode på sidan och visa/gömma felmeddelanden. 
+* **utilities.js** - Innehåller generella funktioner för standardisering av konstruktion av HTML-element, samt verktygsfunktioner för konvertering av datum och tid.
+
+Filen **[main.js](#main-file)** innehåller event handlers för när användaren interagerar med hemsidan. 
+
+
+# <a id="api-file">api.js
 
 Modul med funktioner för att hämta ut data om väder och luftföroreningar från OpenWeather API:
 https://openweathermap.org/
@@ -175,7 +187,7 @@ Logga nuvarande kvalitets-index i första staden vars namn matchar "Stockholm":
 
 
 ***
-# interface.js
+# <a id="interface-file">interface.js
 
 Modul med funktioner för att presentera data om väder och luftföroreningar på webbsidan.
 
@@ -239,9 +251,9 @@ Aktivera/deaktivera darkmode på webbsidan beroende på parametern enableDarkMod
 
 ***
 
-# main.js
+# <a id="main-file">main.js
 
-Huvudscript för sidan som främst innehåller event-handlers för när användaren interagerar med sidan.
+Huvudscript för sidan som främst innehåller event-handlers för när användaren interagerar med sidan. Ställer även in standardvärde för dark/light-mode beroende på användarens inställning i operativsystemet. 
 
 ## Submit-handler för #homeform form
 
@@ -269,7 +281,7 @@ Växlar mellan dark-mode och light-mode för sidans layout.
 
 ## Change-handler för media "prefers-color-scheme: dark"
 
-Växlar dark-mode/light-mode så den motsvarar operativsystemets inställning om användaren ändrar det med sidan uppe.
+Växlar dark/light-mode så den motsvarar operativsystemets inställning om användaren ändrar det med sidan uppe.
 
 ## Submit-handler för #contactform
 
