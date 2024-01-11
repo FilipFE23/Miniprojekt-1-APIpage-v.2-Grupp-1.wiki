@@ -243,7 +243,7 @@ Aktivera/deaktivera darkmode på webbsidan beroende på parametern enableDarkMod
 
 Huvudscript för sidan som främst innehåller event-handlers för när användaren interagerar med sidan.
 
-## Submit-handler: #homeform form
+## Submit-handler för #homeform form
 
 Hanterar sökformulär för vädersökning. 
 
@@ -251,10 +251,26 @@ Anropar [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för att hä
 
 Anropar även [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för att hämta ut väderprognoser för städer som matchar användarens sökning från API, och skickar dem till [buildWeatherForecastsCallback()](#interface-buildWeatherForecastsCallback) för att presentera dem på sidan.
 
-## Submit-handler: #pullutionform form
+## Submit-handler för #pullutionform form
 
 Hanterar sökformulär för sökning på luftföroreningar.
 
 Anropar [getCurrentPollutionByCity()](#api-getCurrentPollutionByCity) för att hämta ut data om luftföroreningar från den första staden som matchar användarens sökning från API, och skickar dem till [buildCurrentPollutionCallback()](#interface-buildCurrentPollutionCallback) för att presentera resultatet på sidan. 
 
 Anropar också [getPollutionForecastByCity()](#api-getPollutionForecastByCity) för att hämta en 5-dygnsprognos över luftföroreningar i städer som matchar användarens sökning från API, och skickar dem till [buildPollutionForecastCallback()](#interface-buildPollutionForecastCallback) för att presentera dem på sidan.
+
+## Click-handler för länkar i #headernav navigationsmeny
+
+Växlar vilken sektion av sidan som är synlig beroende på vilken navigationslänk användaren har klickat på och stänger menyn (i mobilläge).
+
+## Click-handler för knapp #darkmodebutton
+
+Växlar mellan dark-mode och light-mode för sidans layout. 
+
+## Change-handler för media "prefers-color-scheme: dark"
+
+Växlar dark-mode/light-mode så den motsvarar operativsystemets inställning om användaren ändrar det med sidan uppe.
+
+## Submit-handler för #contactform
+
+Simulerar att användaren skickat ett kontaktmeddelande. Visar ett tack-meddelande för användaren och tömmer inmatningsfälten.
