@@ -8,7 +8,7 @@ https://openweathermap.org/
 Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos (var 3e timme) för väder för alla städer som matchar det namnet från API. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
 
 ### Returvärde
-Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt dess väderprognoser.
+Funktionen returnerar sökresultatet i form av ett Promise: Dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt dess väderprognoser.
 
 ### Promise Callback
 Se [buildWeatherForecastsCallback()](#interface-buildWeatherForecastsCallback) för exempel på callback-funktion.
@@ -58,7 +58,7 @@ Logga temperaturen vid första prognostillfället för 10 januari i första stad
 Funktion som tar namnet på en stad som parameter och hämtar nuvarande väder för alla städer som matchar det namnet. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
 
 ### Returvärde
-Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt dess nuvarande väder.
+Funktionen returnerar sökresultat i form av ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt dess nuvarande väder.
 
 ### Promise Callback
 Se [buildCurrentWeatherCallback()](#interface-buildCurrentWeatherCallback) för exempel på callback-funktion.
@@ -105,7 +105,7 @@ Logga temperaturen vid senaste mätning i första staden vars namn matchar "Stoc
 Funktion som tar namnet på en stad som parameter och hämtar ut 5-dygnsprognos för luftföroreningar för alla städer som matchar det namnet från API. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
 
 ### Returvärde
-Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt prognoser om luftföroreningar varje timme i 5 dagar framåt.
+Funktionen returnerar sökresultat i form av ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen samt prognoser om luftföroreningar varje timme i 5 dagar framåt.
 
 ### Promise Callback
 Se [buildPollutionForecastCallback()](#interface-buildPollutionForecastCallback) för exempel på callback-funktion.
@@ -144,7 +144,7 @@ Logga kvalitets-index vid första prognostillfället i första staden vars namn 
 Funktion som tar namnet på en stad som parameter och hämtar data om nuvarande luftföroreningar för alla städer som matchar det namnet. Parametern maxResults begränsar max antal städer resultatet får innehålla. 
 
 ### Returvärde
-Funktionen returnerar ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen data om nuvarande luftföroreningar.
+Funktionen returnerar sökresultat i form av ett Promise; dess callback-funktion får en array med objekt som argument, där varje objekt motsvarar en stad och innehåller kort information om platsen data om nuvarande luftföroreningar.
 
 ### Promise Callback
 **Funktionsparameter** - array med Stad-objekt med följande egenskaper:
@@ -184,6 +184,8 @@ Modul med funktioner för att presentera data om väder och luftföroreningar p�
 
 Callback-funktion för användning med [getWeatherForecastByCity()](#api-getWeatherForecastByCity), bygger HTML-presentation på webbsidan av mottagen data för väderprognoser för städer. Se [getWeatherForecastByCity()](#api-getWeatherForecastByCity) för beskrivning av vad weatherSearchResult-parametern innehåller. 
 
+Varje stad presenteras som en ruta med namn och land överst, följt av väderprognoser grupperade per dag. Hela rutan kan kollapsas och expanderas genom att klicka på stadsnamnet. Listan över prognostillfällen för varje dag kan kollapsas och expanderas genom att klicka på dagens datum.
+
 ### Exempel
 Presentera femdygnsprognos för städer vars namn matchar "Malmö" på webbsidan.
 
@@ -192,6 +194,8 @@ Presentera femdygnsprognos för städer vars namn matchar "Malmö" på webbsidan
 ## <a id="interface-buildCurrentWeatherCallback">function buildCurrentWeatherCallback(weatherSearchResult)
 
 Callback-funktion för användning med [getCurrentWeatherByCity()](#api-getCurrentWeatherByCity), bygger HTML-presentation på webbsidan av mottagen data för nuvarande väder i städer. Se [getCurrentWeatherByCity()](#api-getCurrentWeatherByCity) för beskrivning av vad weatherSearchResult-parametern innehåller. 
+
+Varje stad presenteras som en ruta med namn och land överst, följt av nuvarande väder på stället. Hela rutan kan kollapsas och expanderas genom att klicka på stadsnamnet. 
 
 ### Exempel
 Presentera nuvarande väder i första staden vars namn matchar "Malmö" på webbsidan.
@@ -202,6 +206,8 @@ Presentera nuvarande väder i första staden vars namn matchar "Malmö" på webb
 
 Callback-funktion för användning med [getCurrentPollutionByCity()](#api-getCurrentPollutionByCity), bygger HTML-presentation på webbsidan av mottagen data om aktuella luftföroreningar för städer. Se [getCurrentPollutionByCity()](#api-getCurrentPollutionByCity) för beskrivning av vad pollutionData-parametern innehåller. 
 
+Varje stad presenteras som en ruta med namn och land överst, nuvarande mängder luftföroreningar. Hela rutan kan kollapsas och expanderas genom att klicka på stadsnamnet.
+
 ### Exempel
 Presentera information om aktuella luftföroreningar i första staden vars namn matchar "Malmö" på webbsidan.
 
@@ -210,6 +216,8 @@ Presentera information om aktuella luftföroreningar i första staden vars namn 
 ## <a id="interface-buildPollutionForecastCallback">function buildPollutionForecastCallback(pollutionCities)
 
 Callback-funktion för användning med [getPollutionForecastByCity()](#api-getPollutionForecastByCity), bygger HTML-presentation på webbsidan av mottagen data om 5-dygnsprognoser för luftföroreningar i städer. Se [getPollutionForecastByCity()](#api-getPollutionForecastByCity) för beskrivning av vad pollutionCities-parametern innehåller. 
+
+Varje stad presenteras som en ruta med namn och land överst, följt av prognoser över luftföroreningar grupperade per dag. Hela rutan kan kollapsas och expanderas genom att klicka på stadsnamnet. Listan över prognostillfällen för varje dag kan kollapsas och expanderas genom att klicka på dagens datum.
 
 ### Exempel
 Presentera information om förutspådda luftföroreningar för nästkommande 5 dagar i städer vars namn matchar "Malmö" på webbsidan.
