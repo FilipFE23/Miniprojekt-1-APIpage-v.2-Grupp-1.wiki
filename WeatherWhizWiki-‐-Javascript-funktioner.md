@@ -1,6 +1,6 @@
 # Sammanfattning
 
-Vi använder Javascript för att hämta information från [OpenWeather API](https://openweathermap.org/) och konstruera HTML för att visa väder-rapporter och prognoser om luftföroreningar. Användaren anger namnet på en stad och presenteras med antingen nuvarande väder och femdygnsprognos, eller nuvarande situation med luftföroreningar och en femdygnsprognos.
+Vi använder Javascript för att hämta information från [OpenWeather API](https://openweathermap.org/) och konstruera HTML för att visa väder-rapporter och prognoser om luftföroreningar. Användaren anger namnet på en stad och presenteras med antingen nuvarande väder och femdygnsprognos, eller nuvarande situation med luftföroreningar och en femdygnsprognos. Om mer än en stad matchar angivet sök-kriterie visas första matchningen för nuvarande väder/föroreningar, och upp till fem matchande städer för prognoserna. 
 
 Javascript-koden är uppdelad i en huvudscript-fil (main.js) och tre stycken moduler enligt följande struktur:
 * **[api.js](#api-file)** - Innehåller funktioner för att hämta information från olika API endpoints och behandla datan som fås som svar. 
