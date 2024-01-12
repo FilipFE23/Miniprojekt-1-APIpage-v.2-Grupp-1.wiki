@@ -28,5 +28,16 @@ Källa: https://fastly.picsum.photos/id/93/2000/1334.jpg?hmac=HdhcVTbAYkFCXsu1qB
 
 
 
+
 ### Design draft:
 https://www.figma.com/file/89nnSsfW4sQmAdMb0GbnzY/Weather-app?type=design&node-id=0%3A1&mode=design&t=vt77O9p8Fgztxily-1
+
+Efter att ha studerat några väderappar desktop mode och funnit flera av dom något svåra att urskilja info, eventuellt p.g.a få färger. (Självklart också p.g.a reklam.)
+Hade svårt att veta hur mycket gruppen skulle hinna på den begränsade tiden och utgick från att vi skulle använda de väderikoner som levererades från API:et. (CSS la dock till bakgrundskugga för ikonerna för att de skulle framhävas mer på vit bakgrund.  
+Med dessa detaljer som utgångspunkt valdes en starkare blå/lila färg som komplement till en något mer lekfull men nedtonad orange. Vitt som default light mode och svart som backround-color.
+
+Eftersom API:et levererar mycket info för användaren att ta in efter sökning på Home och Air-pollution sidan, valdes en spartansk avskalad sida. (Också med åtanke till begränsad tid innan deadline.)
+
+Bilden var vi påväg att skippa just för att följa en konsekvent hemsida utan ytterligare plotter. Men adderades till slut för mer dynamik.
+
+Appen går i något institutionell anda för att signalera trovärdighet. (Trots att den levererar svårbedömd data som väder.) Men med morden touch i och med sin färgstarka och mindre traditionella blå/lila.
