@@ -1,5 +1,3 @@
-![](https://filipfe23.github.io/Miniprojekt-1-APIpage-v.2-Grupp-1/images/93-2000x1334.jpg)
-
 # Konceptskiss
 Apputvecklingen började här och tog sig senare mer konkreta uttryck i form av rollindelningar inom teamet och tillämpningar av lösningar som fick layouten att matcha datan vi fick ut av API'et.
 
