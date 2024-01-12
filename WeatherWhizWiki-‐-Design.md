@@ -26,7 +26,7 @@ Källa: https://fontawesome.com/search?q=FACE&o=r&m=free
 **Picture (About us)**
 Källa: https://fastly.picsum.photos/id/93/2000/1334.jpg?hmac=HdhcVTbAYkFCXsu1qBRWeEPiy05Qjc3LbnMWJlfEFjo
 
-![](https://github.com/FilipFE23/Miniprojekt-1-APIpage-v.2-Grupp-1/blob/main/images/about-us-cropped.png)
+![](https://github.com/FilipFE23/Miniprojekt-1-APIpage-v.2-Grupp-1/blob/main/images/about-us-cropped.jpg)
 
 
 
