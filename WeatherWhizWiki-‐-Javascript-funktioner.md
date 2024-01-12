@@ -106,10 +106,11 @@ Se [buildCurrentWeatherCallback()](#interface-buildCurrentWeatherCallback) för 
 
 ### Exempel
 Logga temperaturen vid senaste mätning i första staden vars namn matchar "Stockholm":
-
-`getCurrentWeatherByCity("Stockholm",1).then((weatherSearchResult) => {`
-    `console.log(weatherSearchResult[0].weather.temperature);`
-`});`
+``` javascript
+getCurrentWeatherByCity("Stockholm",1).then((weatherSearchResult) => {
+    console.log(weatherSearchResult[0].weather.temperature);
+});
+```
 
 
 
@@ -145,10 +146,11 @@ Se [buildPollutionForecastCallback()](#interface-buildPollutionForecastCallback)
 
 ### Exempel
 Logga kvalitets-index vid första prognostillfället i första staden vars namn matchar "Stockholm":
-
-`getCurrentWeatherByCity("Stockholm",1).then((pollutionSearchResult) => {`
-    `console.log(pollutionSearchResult[0].pollution[0].qualityIndex);`
-`});`
+``` javascript
+getCurrentWeatherByCity("Stockholm",1).then((pollutionSearchResult) => {
+    console.log(pollutionSearchResult[0].pollution[0].qualityIndex);
+});
+```
 
 
 
@@ -181,11 +183,11 @@ Se [buildCurrentPollutionCallback()](#interface-buildCurrentPollutionCallback) f
 
 ### Exempel
 Logga nuvarande kvalitets-index i första staden vars namn matchar "Stockholm":
-
-`getCurrentWeatherByCity("Stockholm",1).then((weatherSearchResult) => {`
-    `console.log(weatherSearchResult[0].qualityIndex);`
-`});`
-
+``` javascript
+getCurrentWeatherByCity("Stockholm",1).then((weatherSearchResult) => {
+    console.log(weatherSearchResult[0].qualityIndex);
+});
+```
 
 ***
 # <a id="interface-file">interface.js
@@ -201,8 +203,9 @@ Varje stad presenteras som en ruta med namn och land överst, följt av väderpr
 
 ### Exempel
 Presentera femdygnsprognos för städer vars namn matchar "Malmö" på webbsidan.
-
-`getWeatherForecastByCity("Malmö").then(buildWeatherForecastsCallback);`
+``` javascript
+getWeatherForecastByCity("Malmö").then(buildWeatherForecastsCallback);
+```
 
 ## <a id="interface-buildCurrentWeatherCallback">function buildCurrentWeatherCallback(weatherSearchResult)
 
@@ -212,8 +215,9 @@ Varje stad presenteras som en ruta med namn och land överst, följt av nuvarand
 
 ### Exempel
 Presentera nuvarande väder i första staden vars namn matchar "Malmö" på webbsidan.
-
-`getCurrentWeatherByCity("Malmö", 1).then(buildCurrentWeatherCallback);`
+``` javascript
+getCurrentWeatherByCity("Malmö", 1).then(buildCurrentWeatherCallback);
+```
 
 ## <a id="interface-buildCurrentPollutionCallback">function buildCurrentPollutionCallback(pollutionData)
 
@@ -223,8 +227,9 @@ Varje stad presenteras som en ruta med namn och land överst, nuvarande mängder
 
 ### Exempel
 Presentera information om aktuella luftföroreningar i första staden vars namn matchar "Malmö" på webbsidan.
-
-`getCurrentPollutionByCity("Malmö", 1).then(buildCurrentPollutionCallback);`
+``` javascript
+getCurrentPollutionByCity("Malmö", 1).then(buildCurrentPollutionCallback);
+``` javascript
 
 ## <a id="interface-buildPollutionForecastCallback">function buildPollutionForecastCallback(pollutionCities)
 
@@ -234,8 +239,9 @@ Varje stad presenteras som en ruta med namn och land överst, följt av prognose
 
 ### Exempel
 Presentera information om förutspådda luftföroreningar för nästkommande 5 dagar i städer vars namn matchar "Malmö" på webbsidan.
-
-`getPollutionForecastByCity("Malmö").then(buildPollutionForecastCallback);`
+``` javascript
+getPollutionForecastByCity("Malmö").then(buildPollutionForecastCallback);
+```
 
 ## <a id="interface-showErrorMessage">function showErrorMessage(errorText)
 
