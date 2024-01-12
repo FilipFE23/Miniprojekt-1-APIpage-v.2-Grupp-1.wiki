@@ -130,9 +130,11 @@ Se [buildPollutionForecastCallback()](#interface-buildPollutionForecastCallback)
     * **location.country** -                 landskod på landet staden ligger i
     * **location.countryName** -            namn på landet staden ligger i
     * **location.state** -                namnet på den delstat staden ligger i, om relevant.
-* **pollution** -                             array med prognos-objekt som innehåller följande egenskaper:
+* **pollution** -                             objekt där varje prognos-datum är en egenskap (YYYY-MM-DD) som innehåller en array med prognos-objekt som innehåller följande egenskaper:
     * **pollution.date** -                    datum för denna prognos som text (t.ex. 2024-01-10)
     * **pollution.time** -                    tid för denna prognos som text (t.ex. 13:30:15)
+    * **pollution.longDate** -                datum i längre format (t.ex. Wednesday, January 10)
+    * **pollution.timeHour** -                enbart timmen för prognosen (t.ex. 13)
     * **pollution.qualityIndex** -            samlat omdöme, [1, 2, 3, 4, 5] 1 = Good, 2 = Fair, 3 = Moderate, 4 = Poor, 5 = Very Poor
     * **pollution.pollutants** -              objekt med följande egenskaper:
         * **pollution.pollutants.co** -        koncentration av kolmonoxid i μg/m3
@@ -145,10 +147,10 @@ Se [buildPollutionForecastCallback()](#interface-buildPollutionForecastCallback)
         * **pollution.pollutants.nh3** -       koncentration av ammoniak i μg/m3
 
 ### Exempel
-Logga kvalitets-index vid första prognostillfället i första staden vars namn matchar "Stockholm":
+Logga kvalitets-index vid första prognostillfället 10 januari i första staden vars namn matchar "Stockholm":
 ``` javascript
 getCurrentWeatherByCity("Stockholm",1).then((pollutionSearchResult) => {
-    console.log(pollutionSearchResult[0].pollution[0].qualityIndex);
+    console.log(pollutionSearchResult[0].pollution["2024-01-10"][0][0].qualityIndex);
 });
 ```
 
