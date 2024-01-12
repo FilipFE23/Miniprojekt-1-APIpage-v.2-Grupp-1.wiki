@@ -229,7 +229,7 @@ Varje stad presenteras som en ruta med namn och land överst, nuvarande mängder
 Presentera information om aktuella luftföroreningar i första staden vars namn matchar "Malmö" på webbsidan.
 ``` javascript
 getCurrentPollutionByCity("Malmö", 1).then(buildCurrentPollutionCallback);
-``` javascript
+```
 
 ## <a id="interface-buildPollutionForecastCallback">function buildPollutionForecastCallback(pollutionCities)
 
