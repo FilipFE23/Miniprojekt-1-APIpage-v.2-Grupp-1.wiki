@@ -4,8 +4,8 @@ Rapporter om väder och luftföroreningar visas i två olika vyer. Den första �
 
 Utvecklingsteamet består av:
 * Filip - Github-ansvarig, Javascript och Html
-* Johanna - Html markup, dokumentation
+* Johanna - Html markup-ansvarig, dokumentation
 * Kristoffer - Javascript-ansvarig, CSS
-* Petra - CSS-ansvarig, Html
+* Petra - CSS-ansvarig, Html, (design)
 * Erika - UX design, Mockup och Wireframes
 * Kamyar - Dokumentation, Javascript och CSS
