@@ -58,10 +58,11 @@ Se [buildWeatherForecastsCallback()](#interface-buildWeatherForecastsCallback) f
 
 ### Exempel
 Logga temperaturen vid första prognostillfället för 10 januari i första staden vars namn matchar "Stockholm":
-
-`getWeatherForecastByCity("Stockholm",1).then((weatherSearchResult) => {`
-    `console.log(weatherSearchResult[0].forecasts["2024-01-10"][0].temperature);`
-`});`
+``` javascript
+getWeatherForecastByCity("Stockholm",1).then((weatherSearchResult) => {
+    console.log(weatherSearchResult[0].forecasts["2024-01-10"][0].temperature);
+});
+```
 
 
 
