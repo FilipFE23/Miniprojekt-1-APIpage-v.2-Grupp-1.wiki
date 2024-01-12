@@ -1,3 +1,3 @@
 HTML upplägget baserades efter den överläggande skissen. Gruppen kom fram tillsammans att göra det simplare och bara ha en html-fil istället för att ha flera och gömma de element som inte ska användas för "sidan". På så sätt ger man en illusion om att man har flera sidor när man egentligen bara är på samma. Fördelen blir att all kod finns på samma html och även lagras när man gå mellan de olika flikarna och inte behöver nollställas. 
 
-Det var en standard uppdelning av header, main och footer. Vidare i main delades de olika "sidorna" upp i sections för underlättning av att "gömning". Resterande kod fortsatte i standard upplägg. 
+Det var en standard uppdelning av header, main och footer. Vidare i main delades de olika "sidorna" upp i sections för underlättning av att "gömning". Resterande kod fortsatte i standard upplägg efter behov. 
