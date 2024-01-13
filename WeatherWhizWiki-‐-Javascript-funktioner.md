@@ -33,7 +33,7 @@ Se [buildWeatherForecastsCallback()](#interface-buildWeatherForecastsCallback) f
     * **location.sunrise** -                tid då solen går upp på platsen
     * **location.sunset** -                 tid då solen går ner på platsen
 * **forecasts** -                             objekt där varje prognos-datum är en egenskap (YYYY-MM-DD) som innehåller en array av forecast-objekt med följande egenskaper:
-    * **forecasts{}[].dateTime** -                datum och tid för denna prognos som text
+    * **forecasts{yyyy-mm-dd}[#].dateTime** -                datum och tid för denna prognos som text
     * **forecasts.date** -                    datum för denna prognos som text (t.ex. 2024-01-10)
     * **forecasts.longDate** -                datum i längre format (t.ex. Wednesday, January 10)
     * **forecasts.time** -                    klockslag för denna prognos som text (t.ex. 13:30:15)
