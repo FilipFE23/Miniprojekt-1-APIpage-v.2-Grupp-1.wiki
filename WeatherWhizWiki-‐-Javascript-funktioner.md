@@ -34,27 +34,27 @@ Se [buildWeatherForecastsCallback()](#interface-buildWeatherForecastsCallback) f
     * **location.sunset** -                 tid då solen går ner på platsen
 * **forecasts** -                             objekt där varje prognos-datum är en egenskap (YYYY-MM-DD) som innehåller en array av forecast-objekt med följande egenskaper:
     * **forecasts{yyyy-mm-dd}[#].dateTime** -                datum och tid för denna prognos som text
-    * **forecasts.date** -                    datum för denna prognos som text (t.ex. 2024-01-10)
-    * **forecasts.longDate** -                datum i längre format (t.ex. Wednesday, January 10)
-    * **forecasts.time** -                    klockslag för denna prognos som text (t.ex. 13:30:15)
-    * **forecasts.timeHour** -                enbart timmen i klockslaget (t.ex. 13)
-    * **forecasts.timeOfDay** -               tid på dygnet [Day/Night]
-    * **forecasts.cloudinessPercent** -       molnighet i procent [0-100]
-    * **forecasts.temperature** -             temperatur i celsius
-    * **forecasts.temperatureFeelsLike** -    upplevd temperatur pga blåst i celsius
-    * **forecasts.humidityPercent** -         luftfuktighet i procent [0-100]
-    * **forecasts.pressure** -                atmosfäriskt lufttryck (hPa)
-    * **forecasts.visibilityMeters** -        sikt i meter [0-10000]
-    * **forecasts.windSpeed** -               vindhastighet i meter per sekund
-    * **forecasts.windSpeedGust** -           vindhastighet i vindbyar i meter per sekund
-    * **forecasts.windDirectionDegrees** -    vindriktning i grader (Nord = 0, Öst = 90, Syd = 180, Väst 270)
-    * **forecasts.rainOrSnowChance** -        chans för nederbörd i procent [0-100]
-    * **forecasts.snowAmount** -              snömängd i mm
-    * **forecasts.rainAmount** -              regnmängd i mm
-    * **forecasts.weatherType** -             objekt med följande egenskaper: 
-        * **forecasts.weatherType.main** -        vädertyp (t.ex "Clouds"), 
-        * **forecasts.weatherType.description** - kort beskrivning (t.ex "overcast clouds"), 
-        * **forecasts.weatherType.icon** -        ID för väder-ikon från API utan filändelse och sökväg (t.ex "02n")
+    * **forecasts{yyyy-mm-dd}[#].date** -                    datum för denna prognos som text (t.ex. 2024-01-10)
+    * **forecasts{yyyy-mm-dd}[#].longDate** -                datum i längre format (t.ex. Wednesday, January 10)
+    * **forecasts{yyyy-mm-dd}[#].time** -                    klockslag för denna prognos som text (t.ex. 13:30:15)
+    * **forecasts{yyyy-mm-dd}[#].timeHour** -                enbart timmen i klockslaget (t.ex. 13)
+    * **forecasts{yyyy-mm-dd}[#].timeOfDay** -               tid på dygnet [Day/Night]
+    * **forecasts{yyyy-mm-dd}[#].cloudinessPercent** -       molnighet i procent [0-100]
+    * **forecasts{yyyy-mm-dd}[#].temperature** -             temperatur i celsius
+    * **forecasts{yyyy-mm-dd}[#].temperatureFeelsLike** -    upplevd temperatur pga blåst i celsius
+    * **forecasts{yyyy-mm-dd}[#].humidityPercent** -         luftfuktighet i procent [0-100]
+    * **forecasts{yyyy-mm-dd}[#].pressure** -                atmosfäriskt lufttryck (hPa)
+    * **forecasts{yyyy-mm-dd}[#].visibilityMeters** -        sikt i meter [0-10000]
+    * **forecasts{yyyy-mm-dd}[#].windSpeed** -               vindhastighet i meter per sekund
+    * **forecasts{yyyy-mm-dd}[#].windSpeedGust** -           vindhastighet i vindbyar i meter per sekund
+    * **forecasts{yyyy-mm-dd}[#].windDirectionDegrees** -    vindriktning i grader (Nord = 0, Öst = 90, Syd = 180, Väst 270)
+    * **forecasts{yyyy-mm-dd}[#].rainOrSnowChance** -        chans för nederbörd i procent [0-100]
+    * **forecasts{yyyy-mm-dd}[#].snowAmount** -              snömängd i mm
+    * **forecasts{yyyy-mm-dd}[#].rainAmount** -              regnmängd i mm
+    * **forecasts{yyyy-mm-dd}[#].weatherType** -             objekt med följande egenskaper: 
+        * **forecasts{yyyy-mm-dd}[#].weatherType.main** -        vädertyp (t.ex "Clouds"), 
+        * **forecasts{yyyy-mm-dd}[#].weatherType.description** - kort beskrivning (t.ex "overcast clouds"), 
+        * **forecasts{yyyy-mm-dd}[#].weatherType.icon** -        ID för väder-ikon från API utan filändelse och sökväg (t.ex "02n")
 
 ### Exempel
 Logga temperaturen vid första prognostillfället för 10 januari i första staden vars namn matchar "Stockholm":
@@ -131,20 +131,20 @@ Se [buildPollutionForecastCallback()](#interface-buildPollutionForecastCallback)
     * **location.countryName** -            namn på landet staden ligger i
     * **location.state** -                namnet på den delstat staden ligger i, om relevant.
 * **pollution** -                             objekt där varje prognos-datum är en egenskap (YYYY-MM-DD) som innehåller en array med prognos-objekt som innehåller följande egenskaper:
-    * **pollution.date** -                    datum för denna prognos som text (t.ex. 2024-01-10)
-    * **pollution.time** -                    tid för denna prognos som text (t.ex. 13:30:15)
-    * **pollution.longDate** -                datum i längre format (t.ex. Wednesday, January 10)
-    * **pollution.timeHour** -                enbart timmen för prognosen (t.ex. 13)
-    * **pollution.qualityIndex** -            samlat omdöme, [1, 2, 3, 4, 5] 1 = Good, 2 = Fair, 3 = Moderate, 4 = Poor, 5 = Very Poor
-    * **pollution.pollutants** -              objekt med följande egenskaper:
-        * **pollution.pollutants.co** -        koncentration av kolmonoxid i μg/m3
-        * **pollution.pollutants.no** -        koncentration av kvävemonoxid i μg/m3
-        * **pollution.pollutants.no2** -       koncentration av kvävedioxid i μg/m3
-        * **pollution.pollutants.o3** -        koncentration av ozon i μg/m3
-        * **pollution.pollutants.so2** -       koncentration av svaveldioxid i μg/m3
-        * **pollution.pollutants.pm2_5** -     koncentration av fina partiklar i μg/m3
-        * **pollution.pollutants.pm10** -      koncentration av grova partiklar i μg/m3
-        * **pollution.pollutants.nh3** -       koncentration av ammoniak i μg/m3
+    * **pollution{yyyy-mm-dd}[#].date** -                    datum för denna prognos som text (t.ex. 2024-01-10)
+    * **pollution{yyyy-mm-dd}[#].time** -                    tid för denna prognos som text (t.ex. 13:30:15)
+    * **pollution{yyyy-mm-dd}[#].longDate** -                datum i längre format (t.ex. Wednesday, January 10)
+    * **pollution{yyyy-mm-dd}[#].timeHour** -                enbart timmen för prognosen (t.ex. 13)
+    * **pollution{yyyy-mm-dd}[#].qualityIndex** -            samlat omdöme, [1, 2, 3, 4, 5] 1 = Good, 2 = Fair, 3 = Moderate, 4 = Poor, 5 = Very Poor
+    * **pollution{yyyy-mm-dd}[#].pollutants** -              objekt med följande egenskaper:
+        * **pollution{yyyy-mm-dd}[#].pollutants.co** -        koncentration av kolmonoxid i μg/m3
+        * **pollution{yyyy-mm-dd}[#].pollutants.no** -        koncentration av kvävemonoxid i μg/m3
+        * **pollution{yyyy-mm-dd}[#].pollutants.no2** -       koncentration av kvävedioxid i μg/m3
+        * **pollution{yyyy-mm-dd}[#].pollutants.o3** -        koncentration av ozon i μg/m3
+        * **pollution{yyyy-mm-dd}[#].pollutants.so2** -       koncentration av svaveldioxid i μg/m3
+        * **pollution{yyyy-mm-dd}[#].pollutants.pm2_5** -     koncentration av fina partiklar i μg/m3
+        * **pollution{yyyy-mm-dd}[#].pollutants.pm10** -      koncentration av grova partiklar i μg/m3
+        * **pollution{yyyy-mm-dd}[#].pollutants.nh3** -       koncentration av ammoniak i μg/m3
 
 ### Exempel
 Logga kvalitets-index vid första prognostillfället 10 januari i första staden vars namn matchar "Stockholm":
